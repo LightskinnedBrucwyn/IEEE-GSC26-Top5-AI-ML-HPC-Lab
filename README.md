@@ -4,9 +4,13 @@
 
 An independent project by **Treyvon Matthews**, **Team Lead** for Team 191, a **Top 5 finalist** in the 2026 IEEE Computer Society Global Student Challenge.
 
+## [Launch the interactive 3D lab](https://lightskinnedbrucwyn.github.io/IEEE-GSC26-Top5-AI-ML-HPC-Lab/)
+
+Open the lab in your browser and choose **Start incident** to see N-05 go offline. Select **Explain this score** to inspect the model’s prediction. No installation or account required.
+
 **[Download the offline 3D demo](https://github.com/LightskinnedBrucwyn/IEEE-GSC26-Top5-AI-ML-HPC-Lab/raw/refs/heads/main/index.html)** · [Python experiment](lab.py) · [Replay logic](incident.js) · [Tests](test_lab.py)
 
-Save the HTML file and open it in a WebGL 2 browser. Choose **Start incident** to watch N-05 go offline, then select **Explain this score**. No setup or account required.
+For offline use, save the HTML file and open it in a WebGL 2 browser.
 
 ![HPC Systems Lab V4 showing the simulated outage on rack N-05](preview.png)
 
