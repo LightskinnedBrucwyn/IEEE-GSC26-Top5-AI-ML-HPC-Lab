@@ -18,6 +18,16 @@ For offline use, save the HTML file and open it in a WebGL 2 browser.
 
 ![HPC Systems Lab V4 showing the simulated outage on rack N-05](preview.png)
 
+## The Psychology of Machines
+
+I led Team 191 and handled the technical work for Challenge 3 independently. When my scores fell short, I went back to writing out calculations and testing one idea at a time. It felt like being back in science class.
+
+I call it *psychology for machines*. Imagine two jobs with the same average CPU and memory use. One reported every five minutes. The other missed seven of twelve readings. **Would I trust those two averages equally?**
+
+That question changed what I measured. Alongside resource usage, I looked at how often telemetry arrived, how long the gaps lasted and how recently a job had reported. A gap could tell me something about the workload, or it could just be noise.
+
+I built this lab so you can test that distinction yourself. Keep N-04 at the same point in the replay and change how the simulation generates failures. Then check **Model evaluation** to see whether counting gaps helped across all 1,500 held-out jobs.
+
 ## Research background
 
 Treyvon Matthews served as **Team Lead** for Team 191. IEEE lists Pasquale Mesagna and Treyvon Matthews among the [five finalist teams in the 2026 IEEE Computer Society Global Student Challenge](https://www.computer.org/publications/tech-news/events/global-student-challenge-2026).
