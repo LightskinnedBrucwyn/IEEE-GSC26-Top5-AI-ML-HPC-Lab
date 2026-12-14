@@ -19,8 +19,11 @@ export function snapshot(minute){
  const step=Math.min(4,Math.floor(minute/12)), f=minute/12-step;
  return base.map((row,i)=>row.map((v,j)=>{
   if(!load[i])return v;
-  if(i===4&&minute>=24&&minute<48)return load[i][2][j];
+  if(i===4&&minute>=24&&minute<48)return lastOnline[j];
   const unit=j===2?1:5;
   return unit*Math.round(((1-f)*load[i][step][j]+f*load[i][step+1][j])/unit);
  }));
 }
+
+// The outage starts at minute 24. Keep the last observed inputs until recovery.
+const lastOnline = snapshot(23)[4];

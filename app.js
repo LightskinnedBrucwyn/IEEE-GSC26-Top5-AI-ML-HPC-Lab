@@ -67,7 +67,7 @@ $('why').onclick=()=>{
  const pane=$('explanation');pane.hidden=!pane.hidden;
  $('why').setAttribute('aria-expanded',!pane.hidden);
  $('why').textContent=pane.hidden?'Explain this score ↓':'Hide explanation ↑';
- if(!pane.hidden)pane.scrollIntoView({block:'nearest'})
+ if(!pane.hidden) $('why').scrollIntoView({block:'center'})
 };
 $('tray').onclick=()=>{
  sled=!sled;
@@ -107,7 +107,7 @@ function inspect(){
  $('restore').textContent=minute<0?'Restore values':'Replay locked';
  sliders.forEach(s=>s.disabled=minute>=0);
  Array.from($('steps').children).forEach((b,i)=>b.classList.toggle('current',i===step));
- if(offline(selected)) $('state').textContent='OFFLINE · last score';
+ if(offline(selected)) $('state').textContent='Frozen pre-outage score · no new telemetry';
  const [c,m,g]=jobs[selected],idx=(((c-10)/5)*18+(m-10)/5)*9+g;
  const vals=runs[mode].models[1].effects[idx],total=vals.reduce((a,b)=>a+b,0);
  $('effects').innerHTML=vals.slice(0,3).map((x,i)=>'<div class=row><span>'+['CPU','Memory','Missing readings'][i]+'</span><b>'+(x>=0?'+':'')+x.toFixed(3)+'</b></div><i class="'+(x<0?'down':'')+'" style="width:'+Math.min(100,100*Math.abs(x)/Math.max(...vals.slice(0,3).map(Math.abs),.001))+'%"></i>').join('');
