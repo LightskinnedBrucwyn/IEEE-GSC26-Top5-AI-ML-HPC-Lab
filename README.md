@@ -1,3 +1,5 @@
+![FRESCO Early Job Failure Prediction Challenge — Team 191, Pasquale Mesagna and Treyvon Matthews](challenge-3-cover-lightgbm.png)
+
 # AI/ML HPC Lab
 
 An independent project by Treyvon Matthews, a **Top 5 finalist in the 2026 IEEE Computer Society Global Student Challenge**.
