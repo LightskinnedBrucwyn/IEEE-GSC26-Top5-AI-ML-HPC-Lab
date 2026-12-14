@@ -2,7 +2,7 @@
 
 # AI/ML HPC Lab
 
-An independent project by Treyvon Matthews, a **Top 5 finalist in the 2026 IEEE Computer Society Global Student Challenge**.
+An independent project by **Treyvon Matthews**, **Team Lead** for Team 191, a **Top 5 finalist** in the 2026 IEEE Computer Society Global Student Challenge.
 
 **[Download the offline 3D demo](https://github.com/LightskinnedBrucwyn/IEEE-GSC26-Top5-AI-ML-HPC-Lab/raw/refs/heads/main/index.html)** · [Python experiment](lab.py) · [Replay logic](incident.js) · [Tests](test_lab.py)
 
