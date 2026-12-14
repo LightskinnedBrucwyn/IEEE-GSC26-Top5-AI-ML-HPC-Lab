@@ -1,6 +1,8 @@
-# HPC Systems Lab
+# AI/ML HPC Lab
 
-**[Download the offline 3D demo](https://github.com/LightskinnedBrucwyn/HPC-Systems-Lab/raw/refs/heads/main/index.html)** · [Python experiment](lab.py) · [Replay logic](incident.js) · [Tests](test_lab.py)
+An independent project by Treyvon Matthews, a **Top 5 finalist in the 2026 IEEE Computer Society Global Student Challenge**.
+
+**[Download the offline 3D demo](https://github.com/LightskinnedBrucwyn/IEEE-GSC26-Top5-AI-ML-HPC-Lab/raw/refs/heads/main/index.html)** · [Python experiment](lab.py) · [Replay logic](incident.js) · [Tests](test_lab.py)
 
 Save the HTML file and open it in a WebGL 2 browser. Choose **Start incident** to watch N-05 go offline, then select **Explain this score**. No setup or account required.
 
