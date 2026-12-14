@@ -20,17 +20,19 @@ For offline use, save the HTML file and open it in a WebGL 2 browser.
 
 ## The Psychology of Machines
 
-I led Team 191 and handled the technical work for Challenge 3 independently. When my scores fell short, I went back to writing out calculations and testing one idea at a time. It felt like being back in science class.
+As Team 191’s lead for Challenge 3, I kept coming back to two questions. **What is the system telling us? How is it behaving?**
 
-I call it *psychology for machines*. Imagine two jobs with the same average CPU and memory use. One reported every five minutes. The other missed seven of twelve readings. **Would I trust those two averages equally?**
+When our scores fell short, I wrote down my assumptions and tested one idea at a time. What drew me in was the chance to spot a pattern I’d overlooked. I started paying attention to the rhythm of the readings themselves.
 
-That question changed what I measured. Alongside resource usage, I looked at how often telemetry arrived, how long the gaps lasted and how recently a job had reported. A gap could tell me something about the workload, or it could just be noise.
+I call it *psychology for machines*. Imagine two jobs with the same average CPU and memory use. One reported every five minutes. The other missed seven of twelve readings. Would you trust those averages equally?
 
-I built this lab so you can test that distinction yourself. Keep N-04 at the same point in the replay and change how the simulation generates failures. Then check **Model evaluation** to see whether counting gaps helped across all 1,500 held-out jobs.
+I looked at how often each job reported, how long the gaps lasted and how recently the last reading arrived. Could those gaps help us predict a failure, or were they just noise?
+
+You can test that idea in this lab. Pause at **Spillover**, select **N-04** and switch between **Gaps carry signal** and **Random gaps**. Then open **Model evaluation** to see whether counting gaps helped across all 1,500 held-out jobs.
 
 ## Research background
 
-Treyvon Matthews served as **Team Lead** for Team 191. IEEE lists Pasquale Mesagna and Treyvon Matthews among the [five finalist teams in the 2026 IEEE Computer Society Global Student Challenge](https://www.computer.org/publications/tech-news/events/global-student-challenge-2026).
+Pasquale Mesagna and I competed together as Team 191, with me serving as **Team Lead**. IEEE recognized our team as one of the [five finalist teams in the 2026 IEEE Computer Society Global Student Challenge](https://www.computer.org/publications/tech-news/events/global-student-challenge-2026).
 
 The cover below belongs to the team's Challenge 3 report. This separate lab was built with AI assistance and uses its own simulation and models. It contains no competition data or submission code.
 
