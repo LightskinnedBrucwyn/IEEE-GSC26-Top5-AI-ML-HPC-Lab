@@ -6,10 +6,20 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: node replay.test.mjs
+      - run: npm ci && npm run build && git diff --exit-code -- template.html
       - run: docker compose build
       - run: |
           docker compose up -d
-          curl --retry 10 --retry-connrefused -fsS http://localhost:8000/ -o /tmp/page.html
+          curl --retry 12 --retry-all-errors --retry-delay 1 --max-time 5 -fsS http://127.0.0.1:8000/ -o /tmp/page.html
           grep -q 'Compute cluster' /tmp/page.html
-          ! grep -q '__RESULTS__' /tmp/page.html
+          if grep -q '__RESULTS__' /tmp/page.html; then exit 1; fi
+          cmp index.html /tmp/page.html
+      - if: failure()
+        run: docker compose logs
+      - if: always()
+        run: docker compose down

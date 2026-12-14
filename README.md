@@ -1,12 +1,16 @@
-![FRESCO Early Job Failure Prediction Challenge — Team 191, Pasquale Mesagna and Treyvon Matthews](challenge-3-cover-lightgbm.png)
-
 # AI/ML HPC Lab
 
-An independent project by **Treyvon Matthews**, **Team Lead** for Team 191, a **Top 5 finalist** in the 2026 IEEE Computer Society Global Student Challenge.
+An independent lab by **Treyvon Matthews**. Can missing telemetry help a model rank HPC jobs by failure risk?
+
+The outage and workload redistribution are scripted. The browser displays precomputed LightGBM scores and TreeSHAP explanations for synthetic workloads. You can reproduce the results with the [Python experiment](lab.py).
 
 ## [Launch the interactive 3D lab](https://lightskinnedbrucwyn.github.io/IEEE-GSC26-Top5-AI-ML-HPC-Lab/)
 
-Open the lab in your browser and choose **Start incident** to see N-05 go offline. Select **Explain this score** to inspect the model’s prediction. No installation or account required.
+1. Choose **Start incident**, then **Spillover** to pause at minute 36.
+2. Select **N-04** and open **Explain this score**.
+3. Switch from **Gaps carry signal** to **Random gaps**. The rack and incident stay the same while the model changes.
+
+At this snapshot the expanded score changes from 0.844 to 0.491. Open **Model evaluation** to compare average precision across all 1,500 held-out jobs. In this simulation, adding missing readings raised AP from 0.3323 to 0.5681 when gaps carried signal. With random gaps, AP went from 0.3357 to 0.3317.
 
 **[Download the offline 3D demo](https://github.com/LightskinnedBrucwyn/IEEE-GSC26-Top5-AI-ML-HPC-Lab/raw/refs/heads/main/index.html)** · [Python experiment](lab.py) · [Replay logic](incident.js) · [Tests](test_lab.py)
 
@@ -14,15 +18,19 @@ For offline use, save the HTML file and open it in a WebGL 2 browser.
 
 ![HPC Systems Lab V4 showing the simulated outage on rack N-05](preview.png)
 
-## What the lab tests
+## Research background
 
-Can missing telemetry help rank jobs by failure risk? This independent teaching project compares two LightGBM classifiers under two simulated conditions. It uses no competition files, team implementation, trained weights or external APIs. The motivating question comes from Treyvon Matthews’s work with Pasquale Mesagna on Team 191. The simulation and dashboard were built with AI assistance.
+Treyvon Matthews served as **Team Lead** for Team 191. IEEE lists Pasquale Mesagna and Treyvon Matthews among the [five finalist teams in the 2026 IEEE Computer Society Global Student Challenge](https://www.computer.org/publications/tech-news/events/global-student-challenge-2026).
+
+The cover below belongs to the team's Challenge 3 report. This separate lab was built with AI assistance and uses its own simulation and models. It contains no competition data or submission code.
+
+![FRESCO Early Job Failure Prediction Challenge — Team 191, Pasquale Mesagna and Treyvon Matthews](challenge-3-cover-lightgbm.png)
 
 ## Start an incident
 
 Open index.html and choose Start incident. The default cut opens at minute 21. N-05 fails at minute 24, 1.2 seconds after clicking at 1×. For the full 24-second replay, choose Normal and then Resume. The scrubber covers the entire hour. See SIGNATURE.md for the visual and interaction guide. Jump to Spillover to see N-05 offline and the two stages of workload redistribution. Select N-04, then N-06. The line above the scrubber tracks the selected rack’s expanded score. The dim part previews the rest of the script. The horizontal dashed line is 0.5. Click Explain this score to see local TreeSHAP contributions in log-odds. Use Focus rack and Open sled to inspect a stylized dual-processor tray. Reset in the replay controls returns to your saved sandbox. Reset view changes the camera only.
 
-The timeline is scripted in incident.js. Each minute is an independent synthetic summary of a rolling one-hour window. N-05 freezes its last stressed snapshot from minute 24 through 47. Red denotes the scripted outage. Paths illustrate redistribution, not measured traffic. No model controls the incident or predicts its onset. Switching the experiment changes scores and explanations but keeps the events identical. Local contributions and their intercept are computed during training and verified against every expanded-model output in both settings. No production telemetry, competition files or remote services are required.
+The timeline is scripted in incident.js. Each minute is an independent synthetic summary of a rolling one-hour window. N-05 holds its minute 23 readings from minute 24 through 47. Red denotes the scripted outage. Paths illustrate redistribution, not measured traffic. No model controls the incident or predicts its onset. Switching the experiment changes scores and explanations but keeps the events identical. Local contributions and their intercept are computed during training and verified against every expanded-model output in both settings. No production telemetry, competition files or remote services are required.
 
 ## Explore the 3D cluster
 
