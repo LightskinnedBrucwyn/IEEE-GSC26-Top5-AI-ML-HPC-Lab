@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+*.parquet
+node_modules/
+.env
+.env.*
+.DS_Store
