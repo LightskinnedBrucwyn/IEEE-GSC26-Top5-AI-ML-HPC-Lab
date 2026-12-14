@@ -1,12 +1,16 @@
-# AI/ML HPC Lab
+# AI/ML HPC Failure Prediction Simulator
 
-**Treyvon Matthews** · Team Lead, Team 191 · [2026 IEEE Computer Society Global Student Challenge, Top 5 finalist](https://www.computer.org/publications/tech-news/events/global-student-challenge-2026)
+**Treyvon Matthews** · Team Lead, Team 191 · [IEEE Computer Society Global Student Challenge 2026 — Top 5 Finalist](https://www.computer.org/publications/tech-news/events/global-student-challenge-2026)
 
-Can missing telemetry help a model rank HPC jobs by failure risk? I built this independent lab to explore that question with synthetic data.
+Can missing telemetry help a machine learning model predict computational workload failures?
+
+Inspired by my research in Challenge 3 of the 2026 IEEE Computer Society Global Student Challenge, I developed this interactive 3D simulator to demonstrate how machine learning, telemetry analysis, and behavioral pattern recognition can be applied to high-performance computing environments.
+
+Using independently generated synthetic data, the simulator explores how missing information itself can become a meaningful predictive signal.
 
 The outage and workload redistribution are scripted. The browser displays precomputed LightGBM scores and TreeSHAP explanations for synthetic workloads. You can reproduce the results with the [Python experiment](lab.py).
 
-## [Launch the interactive 3D lab](https://lightskinnedbrucwyn.github.io/IEEE-GSC26-Top5-AI-ML-HPC-Lab/)
+## [Launch the interactive 3D simulator](https://lightskinnedbrucwyn.github.io/IEEE-GSC26-Top5-AI-ML-HPC-Lab/)
 
 1. Choose **Start incident**, then **Spillover** to pause at minute 36.
 2. Select **N-04** and open **Explain this score**.
